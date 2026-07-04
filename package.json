@@ -1,0 +1,35 @@
+{
+  "name": "create-prism",
+  "version": "1.0.0",
+  "description": "A fast, no-nonsense CLI to scaffold Node.js + Express + Prisma (MySQL) starter projects in JavaScript or TypeScript.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "express",
+    "prisma",
+    "mysql",
+    "starter",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "fs-extra": "^11.3.6",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2"
+  },
+  "bin": {
+    "create-prism": "src/index.js",
+    "refract": "src/index.js"
+  },
+  "files": [
+    "src",
+    "templates"
+  ]
+}
